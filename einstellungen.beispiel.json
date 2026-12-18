@@ -1,0 +1,5 @@
+{
+  "geraet": "server",
+  "freigabe": "smb://server/daten/",
+  "name": "Netzlaufwerk"
+}

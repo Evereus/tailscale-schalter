@@ -1,0 +1,8 @@
+{
+  "uuid": "tailscale-schalter@evereus.github.io",
+  "name": "Tailscale-Schalter",
+  "description": "Schalter in der oberen Leiste neben der Uhr: Tailscale ein- und ausschalten, Status und IP anzeigen, optional ein Netzlaufwerk automatisch einhängen.",
+  "shell-version": ["40", "41", "42", "43", "44"],
+  "url": "https://github.com/Evereus/tailscale-schalter",
+  "version": 1
+}
